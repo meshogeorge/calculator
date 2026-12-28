@@ -10,6 +10,7 @@ A desktop calculator application built with **Python** and **Tkinter**, inspired
 - Percentage (`%`), square (`x²`), and square root (`²√x`) with negative-input validation
 - Sign toggle (`+/-`), backspace (`⌫`), clear entry (`CE`), and clear all (`C`)
 - Clean, fixed-size GUI built with Python's standard library (`tkinter` and `math`)
+- Reciprocal (`⅟x`) and memory functions (`MC`, `MR`, `M+`, `M−`, `MS`)
 
 ## How to Run
 No external packages are required — just Python 3 with Tkinter:
