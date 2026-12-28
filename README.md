@@ -23,7 +23,4 @@ python Calculator.py
 - `math` (standard library)
 
 ## Planned Improvements
-- Fix the reciprocal (`⅟x`) button mapping so it executes `1 / x` properly.
-- Wire up the memory buttons (`MC`, `MR`, `MS`, `M+`, `M−`) to the existing `memory_operation` helper.
-- Replace `eval()` with a safer expression parser.
 - Add a screenshot/GIF of the app UI.
