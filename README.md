@@ -2,6 +2,9 @@
 
 A desktop calculator application built with **Python** and **Tkinter**, inspired by the Windows Calculator interface.
 
+## Preview
+![Calculator Preview](screenshot.png)
+
 ## Features
 - Basic arithmetic operations: addition (`+`), subtraction (`−`), multiplication (`×`), and division (`÷`)
 - Percentage (`%`), square (`x²`), and square root (`²√x`) with negative-input validation
@@ -21,6 +24,3 @@ python Calculator.py
 - Python 3
 - Tkinter
 - `math` (standard library)
-
-## Planned Improvements
-- Add a screenshot/GIF of the app UI.
