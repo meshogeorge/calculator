@@ -1,5 +1,4 @@
-# pip install pyinstaller
-# pyinstaller --onefile TEST.py
+
 import tkinter as tk
 from tkinter import messagebox
 import math
@@ -10,29 +9,24 @@ class Calculator:
         self.root.geometry("320x500")
         self.root.resizable(False, False)
         
-        # المتغيرات الأساسية
         self.expression = ""
         self.memory = 0
         
-        # إنشاء الواجهة
         self.create_widgets()
         
     def create_widgets(self):
-        # إطار العنوان (محاكاة شريط العنوان)
         title_bar = tk.Frame(self.root, bg='#e5e5e5', height=32, relief='raised', bd=1)
         title_bar.pack(fill='x', padx=2, pady=2)
         
         title_label = tk.Label(title_bar, text="Calculator", bg='#e5e5e5', font=('Segoe UI', 10))
         title_label.pack(side='left', padx=5)
         
-        # شريط الأدوات
         toolbar = tk.Frame(self.root, bg='#f3f3f3', height=35, relief='groove', bd=1)
         toolbar.pack(fill='x', padx=2)
         
         mode_label = tk.Label(toolbar, text="Mesho George", bg="#f3f3f3", font=('Segoe UI', 15, 'bold'))
         mode_label.pack(pady=5)
         
-        # شاشة العرض
         display_frame = tk.Frame(self.root, bg='#f3f3f3')
         display_frame.pack(fill='x', padx=10, pady=10)
         
@@ -42,16 +36,13 @@ class Calculator:
                                anchor='e', justify='right')
         self.display.pack(fill='x')
         
-        # أزرار الذاكرة
         memory_frame = tk.Frame(self.root, bg='#f3f3f3')
         memory_frame.pack(fill='x', padx=10, pady=5)
         
        
-        # أزرار الآلة الحاسبة الرئيسية
         buttons_frame = tk.Frame(self.root, bg='#f3f3f3')
         buttons_frame.pack(fill='both', expand=True, padx=10, pady=10)
         
-        # تعريف الأزرار
         buttons = [
             ['%', 'CE', 'C', '⌫'],
             ['⅟x', 'x²', '²√x', '÷'],
@@ -61,7 +52,6 @@ class Calculator:
             ['+/-', '0', '.', '=']
         ]
         
-        # إنشاء الأزرار
         for i, row in enumerate(buttons):
             for j, text in enumerate(row):
                 if text == '=':
@@ -135,7 +125,6 @@ class Calculator:
                 self.display_var.set("Empty")
                 self.expression = ""
         else:
-            # استبدال الرموز لتناسب eval في Python
             if key == '×':
                 key = '×'
             elif key == '÷':
@@ -148,7 +137,6 @@ class Calculator:
     
     def calculate(self):
         try:
-            # استبدال الرموز قبل التقييم
             expression = self.expression.replace('×', '*').replace('÷', '/').replace('−', '-')
             result = eval(expression)
             self.expression = str(result)
